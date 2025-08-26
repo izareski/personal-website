@@ -1,0 +1,39 @@
+{
+  "files": {
+    "main.css": "/static/css/main.ab48a140.css",
+    "main.js": "/static/js/main.af106167.js",
+    "static/media/jungle_mist.jpg": "/static/media/jungle_mist.a1a833dc42cb9483a047.jpg",
+    "static/media/ocean_man.jpg": "/static/media/ocean_man.5267d5e6ac06a02fa06c.jpg",
+    "static/media/asteroid_simulator.png": "/static/media/asteroid_simulator.875fd3c7e0b11d416ad1.png",
+    "static/media/sunset_surf.jpg": "/static/media/sunset_surf.62bbdf1e0088d6fdcf89.jpg",
+    "static/media/quick_cash.png": "/static/media/quick_cash.aa489562b29afa5871b8.png",
+    "static/media/kayak_pfp.jpg": "/static/media/kayak_pfp.ec4b5500186bdc3f3957.jpg",
+    "static/media/volcano_walk.jpg": "/static/media/volcano_walk.50fa9015296d250b3b21.jpg",
+    "static/media/volcano_grass.jpg": "/static/media/volcano_grass.3f1b079f57c78ba9d2d9.jpg",
+    "static/media/inter-latin-ext-wght-normal.woff2": "/static/media/inter-latin-ext-wght-normal.8bff79fbfaa8b8167a0b.woff2",
+    "static/media/volcano_sunset.jpg": "/static/media/volcano_sunset.2fab6faa8e9c246ca48f.jpg",
+    "static/media/hill_sunset.jpg": "/static/media/hill_sunset.f2d9dab9049e08c6ed0a.jpg",
+    "static/media/sunset_field.jpg": "/static/media/sunset_field.2f7797c0041788d58cf5.jpg",
+    "static/media/inter-latin-wght-normal.woff2": "/static/media/inter-latin-wght-normal.4f2981d82860061bca3e.woff2",
+    "static/media/volcano_ridge.jpg": "/static/media/volcano_ridge.ed37be9434bdaa744be6.jpg",
+    "static/media/horror_game.jpg": "/static/media/horror_game.8ac2c55703ab9dafe224.jpg",
+    "static/media/resume.pdf": "/static/media/resume.b941ec907aa9624f720d.pdf",
+    "static/media/dal_logo.png": "/static/media/dal_logo.ac753ef22d6c562f3b28.png",
+    "static/media/inter-cyrillic-ext-wght-normal.woff2": "/static/media/inter-cyrillic-ext-wght-normal.e5b004735aeeefff3826.woff2",
+    "static/media/markov_chain.png": "/static/media/markov_chain.1b877fd82e23e30e85aa.png",
+    "static/media/inter-greek-wght-normal.woff2": "/static/media/inter-greek-wght-normal.e322bb327758c5fc4be5.woff2",
+    "static/media/inter-cyrillic-wght-normal.woff2": "/static/media/inter-cyrillic-wght-normal.2008fa337b88a5ae6346.woff2",
+    "static/media/inter-greek-ext-wght-normal.woff2": "/static/media/inter-greek-ext-wght-normal.5e7efe2c7d99bb0c4a3b.woff2",
+    "static/media/inter-vietnamese-wght-normal.woff2": "/static/media/inter-vietnamese-wght-normal.ab4bb8dcda024fe6eff2.woff2",
+    "static/media/mozrt_logo.avif": "/static/media/mozrt_logo.44460c24d8b1c98a9916.avif",
+    "static/media/signature_black.svg": "/static/media/signature_black.d4aada847232d87237fa044c0bee83d3.svg",
+    "static/media/signature_white.svg": "/static/media/signature_white.eb276a43b0c16001d7f96f48f2d12ce0.svg",
+    "index.html": "/index.html",
+    "main.ab48a140.css.map": "/static/css/main.ab48a140.css.map",
+    "main.af106167.js.map": "/static/js/main.af106167.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab48a140.css",
+    "static/js/main.af106167.js"
+  ]
+}
